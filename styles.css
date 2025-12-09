@@ -1,0 +1,14 @@
+body { font-family: Arial,sans-serif; margin:0; background:#FAF7F0; color:#4A2C12; }
+.container{width:90%; max-width:1100px; margin:auto;}
+.logo{font-weight:900; font-size:24px; background:linear-gradient(135deg,#D4AF37,#F5D270); -webkit-background-clip:text; color:transparent;}
+.main-nav a{margin-left:16px; text-decoration:none; color:#4A2C12; font-weight:600;}
+.btn{padding:12px 24px; background:#4A2C12; color:white; border-radius:10px; text-decoration:none; display:inline-block; font-weight:700;}
+.btn.outline{background:transparent; border:2px solid #D4AF37; color:#4A2C12;}
+.hero{padding:80px 0; text-align:center;}
+.lead{color:#6B4423;}
+.section{padding:60px 0;}
+.menu-grid, .gallery-grid, .reviews-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:18px;}
+.card{background:#fff; padding:16px; border-radius:12px; border:1px solid #EDE7DF; box-shadow:0 6px 18px rgba(0,0,0,0.06);}
+.gallery-card img{width:100%; border-radius:8px;}
+.review-card p{font-style:italic;}
+.site-footer{background:#111; color:white; text-align:center; padding:18px 0; margin-top:30px;}
